@@ -6,6 +6,10 @@ By day I study for a Bachelor of Artificial Intelligence at NASTP Institute of I
 
 ## Projects
 
+**[Objection Coach](https://github.com/KAELVYX/objection-coach)**
+Type what a prospect said on a cold call, and a machine learning model names the objection and suggests a reply. TF-IDF and logistic regression trained with scikit-learn, then rewritten in plain JavaScript so it runs in the browser with no server. [Try it live](https://kaelvyx.github.io/objection-coach/).
+`Python` `scikit-learn` `NLP` `JavaScript`
+
 **[Crypto Signal Predictor](https://github.com/KAELVYX/crypto-signal-predictor)**
 A machine learning model that predicts whether a coin will close higher tomorrow. It pools daily Binance data for 12 coins, splits train, validation and test strictly by time, and compares Random Forest, gradient boosting and logistic regression against simple baselines. The whole thing trains in the browser with Pyodide.
 `Python` `scikit-learn` `pandas` `Pyodide`
