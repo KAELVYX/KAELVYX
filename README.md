@@ -6,6 +6,10 @@ By day I study for a Bachelor of Artificial Intelligence at NASTP Institute of I
 
 ## Projects
 
+**[Neural Net Playground](https://github.com/KAELVYX/neural-net-playground)**
+A neural network written from scratch in JavaScript, with no machine learning libraries. Forward pass, backpropagation and the Adam optimiser are all written by hand and checked against numerical gradients. Pick a shape and watch it learn live, down to what each hidden neuron detects. [Try it live](https://kaelvyx.github.io/neural-net-playground/).
+`JavaScript` `Neural Networks` `Backpropagation`
+
 **[Objection Coach](https://github.com/KAELVYX/objection-coach)**
 Type what a prospect said on a cold call, and a machine learning model names the objection and suggests a reply. TF-IDF and logistic regression trained with scikit-learn, then rewritten in plain JavaScript so it runs in the browser with no server. [Try it live](https://kaelvyx.github.io/objection-coach/).
 `Python` `scikit-learn` `NLP` `JavaScript`
@@ -24,7 +28,7 @@ A console Zakat calculator in 32-bit x86 assembly. It checks nisab against gold 
 
 ## What I work with
 
-**Code:** Python, scikit-learn, pandas, NumPy, Matplotlib, C++, JavaScript, x86 Assembly (MASM), Git, Hugging Face
+**Code:** Python, scikit-learn, pandas, NumPy, Matplotlib, neural networks, NLP, C++, JavaScript, x86 Assembly (MASM), Git, Hugging Face
 
 **Sales:** outbound prospecting, appointment setting, closing, objection handling, CRM
 
