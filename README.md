@@ -1,37 +1,41 @@
-# Hi, I'm Sarim
+<img src="banner.jpg" alt="Sarim Imran: I close deals and build with AI" width="100%">
 
-I close deals and build with AI.
+### Hi, I'm Sarim 👋
 
-By day I study for a Bachelor of Artificial Intelligence at NASTP Institute of Information Technology in Lahore. By night I work as a sales closer and business development rep for companies in the US and Canada, across real estate, business financing, telecom and software. Selling every day keeps me close to the real problems businesses have, and building with AI is how I want to solve them.
+I'm studying for a Bachelor of Artificial Intelligence at NASTP Institute of Information Technology (NIIT) in Lahore, and I work as a B2B sales closer and appointment setter for companies in the US and Canada, mostly in business financing, software and digital products.
+
+Selling every day shows me where businesses actually lose time and money. Building with machine learning is how I want to fix some of it. Everything below is something I built, and most of it runs live in your browser.
 
 ## Projects
 
-**[Neural Net Playground](https://github.com/KAELVYX/neural-net-playground)**
-A neural network written from scratch in JavaScript, with no machine learning libraries. Forward pass, backpropagation and the Adam optimiser are all written by hand and checked against numerical gradients. Pick a shape and watch it learn live, down to what each hidden neuron detects. [Try it live](https://kaelvyx.github.io/neural-net-playground/).
-`JavaScript` `Neural Networks` `Backpropagation`
-
-**[Objection Coach](https://github.com/KAELVYX/objection-coach)**
-Type what a prospect said on a cold call, and a machine learning model names the objection and suggests a reply. TF-IDF and logistic regression trained with scikit-learn, then rewritten in plain JavaScript so it runs in the browser with no server. [Try it live](https://kaelvyx.github.io/objection-coach/).
-`Python` `scikit-learn` `NLP` `JavaScript`
-
-**[Crypto Signal Predictor](https://github.com/KAELVYX/crypto-signal-predictor)**
-A machine learning model that predicts whether a coin will close higher tomorrow. It pools daily Binance data for 12 coins, splits train, validation and test strictly by time, and compares Random Forest, gradient boosting and logistic regression against simple baselines. The whole thing trains in the browser with Pyodide.
-`Python` `scikit-learn` `pandas` `Pyodide`
-
-**[Tarana](https://github.com/KAELVYX/tarana)**
-A music player built with my Data Structures lab group, where every feature runs on a structure we wrote ourselves: a doubly linked list for the playlist, stacks for history and undo, a queue for Up Next and a priority queue for Most Played. The original is in C++, and this is the version for phones. [Try it live](https://kaelvyx-tarana.static.hf.space).
-`JavaScript` `Data Structures` `PWA`
-
-**Zakat Calculator** (building now)
-A console Zakat calculator in 32-bit x86 assembly. It checks nisab against gold or silver and works out Zakat on assets after debts, plus Fitrana and Ushr.
-`x86 Assembly` `MASM` `Irvine32`
+| | Project | What it is | Built with |
+| --- | --- | --- | --- |
+| 🧠 | **[Neural Net Playground](https://github.com/KAELVYX/neural-net-playground)**<br>[Try it live](https://kaelvyx.github.io/neural-net-playground/) | A neural network written from scratch, no ML libraries. Backprop and Adam by hand, gradient-checked, and you can watch every hidden neuron learn. | JavaScript, Canvas |
+| 📞 | **[Objection Coach](https://github.com/KAELVYX/objection-coach)**<br>[Try it live](https://kaelvyx.github.io/objection-coach/) | Type what a prospect said on a cold call. The model names the objection and suggests a reply. Built from my own sales work. | Python, scikit-learn, NLP |
+| 📈 | **[Crypto Signal Predictor](https://github.com/KAELVYX/crypto-signal-predictor)**<br>[Try it live](https://kaelvyx.github.io/crypto-signal-predictor/) | Predicts next-day direction for 12 coins, tested honestly against baselines on 2024 onward data. Trains in your browser with Pyodide. | Python, scikit-learn, pandas |
+| 🎵 | **[Tarana](https://github.com/KAELVYX/tarana)**<br>[Try it live](https://kaelvyx-tarana.static.hf.space) | A music player where every feature runs on a data structure we wrote: linked lists, stacks, queues. Installs on your phone. | C++ original, JavaScript PWA |
+| 🧮 | **Zakat Calculator**<br>*in progress* | A console Zakat calculator in 32-bit x86 assembly. Checks nisab against gold or silver, handles debts, Fitrana and Ushr. | x86 Assembly, MASM |
 
 ## What I work with
 
-**Code:** Python, scikit-learn, pandas, NumPy, Matplotlib, neural networks, NLP, C++, JavaScript, x86 Assembly (MASM), Git, Hugging Face
+![Python](https://img.shields.io/badge/Python-0b1a3a?style=for-the-badge&logo=python&logoColor=4d94ff)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0b1a3a?style=for-the-badge&logo=scikitlearn&logoColor=4d94ff)
+![pandas](https://img.shields.io/badge/pandas-0b1a3a?style=for-the-badge&logo=pandas&logoColor=4d94ff)
+![NumPy](https://img.shields.io/badge/NumPy-0b1a3a?style=for-the-badge&logo=numpy&logoColor=4d94ff)
+![JavaScript](https://img.shields.io/badge/JavaScript-0b1a3a?style=for-the-badge&logo=javascript&logoColor=4d94ff)
+![C++](https://img.shields.io/badge/C++-0b1a3a?style=for-the-badge&logo=cplusplus&logoColor=4d94ff)
+![Assembly](https://img.shields.io/badge/x86_Assembly-0b1a3a?style=for-the-badge&logo=intel&logoColor=4d94ff)
+![Git](https://img.shields.io/badge/Git-0b1a3a?style=for-the-badge&logo=git&logoColor=4d94ff)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0b1a3a?style=for-the-badge&logo=huggingface&logoColor=4d94ff)
 
-**Sales:** outbound prospecting, appointment setting, closing, objection handling, CRM
+**On the sales side:** outbound prospecting, cold calling, appointment setting, closing, objection handling and CRM work for US and Canadian clients.
+
+## Right now
+
+- Finishing the Zakat Calculator in assembly
+- Open to sales and business development work with US and Canadian teams
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/sarim-imrann) · [Hugging Face](https://huggingface.co/kaelvyx)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sarim--imrann-0b1a3a?style=for-the-badge&logo=linkedin&logoColor=4d94ff)](https://www.linkedin.com/in/sarim-imrann)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-kaelvyx-0b1a3a?style=for-the-badge&logo=huggingface&logoColor=4d94ff)](https://huggingface.co/kaelvyx)
