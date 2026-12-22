@@ -10,6 +10,7 @@ Selling every day shows me where businesses actually lose time and money. Buildi
 
 | | Project | What it is | Built with |
 | --- | --- | --- | --- |
+| 🤝 | **[Dealmaker](https://github.com/KAELVYX/dealmaker)**<br>[Try it live](https://kaelvyx.github.io/dealmaker/) | An AI that teaches itself to negotiate by bargaining against itself. Watch it learn in a few seconds, then try to close a deal against it and get your moves graded. | JavaScript, game theory (CFR+), Bayes |
 | 🧠 | **[Neural Net Playground](https://github.com/KAELVYX/neural-net-playground)**<br>[Try it live](https://kaelvyx.github.io/neural-net-playground/) | A neural network written from scratch, no ML libraries. Backprop and Adam by hand, gradient-checked, and you can watch every hidden neuron learn. | JavaScript, Canvas |
 | 📞 | **[Objection Coach](https://github.com/KAELVYX/objection-coach)**<br>[Try it live](https://kaelvyx.github.io/objection-coach/) | Type what a prospect said on a cold call. The model names the objection and suggests a reply. Built from my own sales work. | Python, scikit-learn, NLP |
 | 📈 | **[Crypto Signal Predictor](https://github.com/KAELVYX/crypto-signal-predictor)**<br>[Try it live](https://kaelvyx.github.io/crypto-signal-predictor/) | Predicts next-day direction for 12 coins, tested honestly against baselines on 2024 onward data. Trains in your browser with Pyodide. | Python, scikit-learn, pandas |
